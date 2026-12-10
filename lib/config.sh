@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Configuration variables for Vulnotes CLI
 
-VERSION="1.0.9"
+VERSION="1.0.10"
 
 # Fixed URLs
 MANAGER_URL="https://manager.vulnotes.com"
